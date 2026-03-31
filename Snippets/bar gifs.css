@@ -1,0 +1,29 @@
+.player-controls .playback-progressbar.playback-progressbar-isInteractive::before {
+    content: '';
+    width: 120px;
+    height: 64px;
+    bottom: calc(100% - 8px);
+    left: 2px;
+    position: absolute;
+    image-rendering: pixelated;
+    background-image: url("https://github.com/CE-Timmer/images/blob/main/output-onlinegiftools.gif?raw=true");
+    background-size: 64px 64px;
+    background-position: 0px 0px;
+    background-repeat: no-repeat;
+    pointer-events: none
+}
+
+.volume-bar__slider-container .playback-progressbar.playback-progressbar-isInteractive::before {
+    content: '';
+    width: 120px;
+    height: 25px;
+    bottom: calc(100% - 4px);
+    left: 5px;
+    position: absolute;
+    image-rendering: pixelated;
+    background-image: url("https://github.com/CE-Timmer/images/blob/main/cat_transparent.gif?raw=true");
+    background-size: 25px 25px;
+    background-position: 0px 0px;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
